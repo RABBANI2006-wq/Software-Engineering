@@ -77,8 +77,8 @@ Software-Engineering-and-Agile-Development/
 
 | Chapter | Subject | Material |
 |---|---|---|
-| 1 | Introduction to Software Engineering | PPT |
-| 3 | Requirements Engineering | PPT |
+| 1 | Introduction to Software Engineering | PDF |
+| 3 | Requirements Engineering | PDF |
 
 ## 💡 Purpose of This Repository
 
